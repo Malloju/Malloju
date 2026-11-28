@@ -1,6 +1,6 @@
 # Malloju-
 # 💫 About Me:
-👋 Hey, I'm **Vishu**
+👋 Hey, I'm **Vishwam**
 
 A **B.Tech CSE student** passionate about **Software Development, Data Structures & Algorithms, and Machine Learning**.  
 Focused on building **strong fundamentals**, solving real problems, and growing consistently.
